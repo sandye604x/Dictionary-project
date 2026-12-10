@@ -17,7 +17,7 @@ function App() {
             <Dictionary />
           </main>
         <footer className="App-footer text-center">
-          This project was coded by Sandhya Ellis. It is available on GitHub and hosted on Render.
+          This project was coded by Sandhya Ellis. It is available on <a href="https://github.com/sandye604x/Dictionary-project" target="_blank">GitHub</a> and hosted on<a href="https://dashboard.render.com/" target="_blank"> Render</a>.
         </footer>
         </div> 
       </div>    
