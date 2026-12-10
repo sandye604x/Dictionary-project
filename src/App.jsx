@@ -1,4 +1,5 @@
 import reactLogo from "./assets/react.svg";
+import Dictionary from "./Dictionary";
 import './App.css'
 
 function App() {
@@ -6,11 +7,20 @@ function App() {
   return (
    
         <div className="App">
-          <header className = "App-header">
+         <div className="container">
+          <header className = "App-header">   
           <img src={reactLogo} className="App-logo img-fluid" alt="React logo" />
-          <a href = "#" className="btn btn-primary mt-5">Hello</a>
+          <h1>Dictionary</h1>
           </header>
-        </div>     
+
+          <main>
+            <Dictionary />
+          </main>
+        <footer className="App-footer text-center">
+          This project was coded by Sandhya Ellis. It is available on GitHub and hosted on Render.
+        </footer>
+        </div> 
+      </div>    
   );
 }
 
