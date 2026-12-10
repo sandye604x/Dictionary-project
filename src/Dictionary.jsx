@@ -1,5 +1,7 @@
 import { useState } from "react";
 import Results from "./Results";
+import "./Dictionary.css";
+import "./Results.css";
 import axios from "axios";
 
 export default function Dictionary () {

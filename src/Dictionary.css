@@ -1,17 +1,18 @@
 .search-form {
   display: flex;
-  width: 300px;
-  margin: 30px auto;
+  width: 315px;
+  margin: 20px auto;
 }
 
 .search-input {
   flex: 1;
-  min-width: 0;
   padding: 12px;
   border: 1px solid #999;
   background-color: #f1f1f1;
   font-size: 16px;
   outline: none;
+  border-top-left-radius:7px;
+  border-bottom-left-radius: 7px;
 }
 
 .search-button {
@@ -20,7 +21,9 @@
   color: white;
   border: 1px solid #2196f3;
   cursor: pointer;
-  font-size: 18px;
+  font-size: 16px;
+  border-top-right-radius:7px;
+  border-bottom-right-radius: 7px;
 }
 
 .search-button:hover {

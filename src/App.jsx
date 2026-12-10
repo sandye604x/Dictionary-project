@@ -1,5 +1,6 @@
 import reactLogo from "./assets/react.svg";
 import Dictionary from "./Dictionary";
+import "./Dictionary.css"
 import './App.css'
 
 function App() {
