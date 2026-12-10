@@ -1,16 +1,17 @@
 import { useState } from "react";
+import Results from "./Results";
 import axios from "axios";
 
 export default function Dictionary () {
   const [keyword, setKeyword] =useState("");
-  const [message, setMessage] = useState ("");
+  const [results, setResults] = useState (null);
 
     function handleKeywordChange (event) {
      setKeyword (event.target.value);
     }
 
     function handleResponse (response) {
-     console.log(response.data[0]);
+     setResults(response.data[0]);
     }
 
     function search(event) {
@@ -19,8 +20,6 @@ export default function Dictionary () {
      let apiUrl = `https://api.dictionaryapi.dev/api/v2/entries/en_US/${keyword}`;
 
      axios.get(apiUrl).then(handleResponse);
-
-     setMessage(`Searching for ${keyword} definition..`);
     }
 
     return (
@@ -30,7 +29,8 @@ export default function Dictionary () {
           <button type="submit" className="search-button" aria-label="search">🔍</button>
         </form>
         <br />
-        <p>{message}</p>
+        <Results results= {results}/>
+        
      </div>
         
     );

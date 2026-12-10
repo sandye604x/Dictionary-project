@@ -10,7 +10,7 @@ function App() {
          <div className="container">
           <header className = "App-header">   
           <img src={reactLogo} className="App-logo img-fluid" alt="React logo" />
-          <h1>Dictionary</h1>
+          <h1>📚 Dictionary</h1>
           </header>
 
           <main>

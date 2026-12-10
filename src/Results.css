@@ -1,0 +1,12 @@
+.Results h2 {
+  margin: 20px 0 10px 30px;
+  text-align:left;
+  font-size:28px;
+  font-weight:600;
+}
+
+.Results h2::first-letter {
+  text-transform: uppercase;
+}
+
+
