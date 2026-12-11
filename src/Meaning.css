@@ -7,14 +7,33 @@
 }
 
 .Meaning p {
-  line-height: 1.5;
-  margin-bottom: 25px; 
-  text-align:left;
+  line-height: 1.5; 
+  text-align:left !important;
   margin-left:30px;
   font-size:16px;
+  margin-bottom:10px;
 }
 
 .Meaning em {
   color: #777;
-  font-size: 16px; 
+  font-size: 16px;
+}
+
+.Synonyms li {
+  list-style:none;
+  font-size:16px;
+  text-align:left !important;
+}
+
+.Synonyms {
+  line-height: 1.5;
+  margin-left: 30px;
+  text-align: left;
+  font-size: 16px;
+  margin-bottom:20px;
+}
+
+.Synonyms ul {
+  padding-left: 0;
+  margin-top: 8px;
 }
