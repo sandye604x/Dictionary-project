@@ -17,6 +17,7 @@
 .Meaning em {
   color: #777;
   font-size: 16px;
+  margin-bottom:10px;
 }
 
 .Synonyms li {
@@ -37,3 +38,4 @@
   padding-left: 0;
   margin-top: 8px;
 }
+
