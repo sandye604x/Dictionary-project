@@ -15,10 +15,10 @@ function App() {
           </header>
 
           <main>
-            <Dictionary />
+            <Dictionary defaultkeyword="sunset"/>
           </main>
         <footer className="App-footer text-center">
-          This project was coded by Sandhya Ellis. It is available on <a href="https://github.com/sandye604x/Dictionary-project" target="_blank">GitHub</a> and hosted on<a href="https://dashboard.render.com/" target="_blank"> Render</a>.
+          This project was coded by Sandhya Ellis. It is available on <a href="https://github.com/sandye604x/Dictionary-project" target="_blank">GitHub</a> and hosted on <a href="https://dashboard.render.com/" target="_blank"> Render</a>.
         </footer>
         </div> 
       </div>    

@@ -1,12 +1,11 @@
 .Meaning h3 {
-  font-size:20px;
   text-align:left;
   margin-left:30px;
   font-size:22px;
   font-weight:600;
 }
 
-.Meaning p {
+.Meaning .definition {
   line-height: 1.5; 
   text-align:left !important;
   margin-left:30px;
@@ -14,28 +13,14 @@
   margin-bottom:10px;
 }
 
-.Meaning em {
-  color: #777;
-  font-size: 16px;
+.Meaning .example {
+  color:#70757a;
+  font-size: 15px;
+  font-style:italic;
   margin-bottom:10px;
+  margin-left:30px;
+  text-align:left;
 }
 
-.Synonyms li {
-  list-style:none;
-  font-size:16px;
-  text-align:left !important;
-}
 
-.Synonyms {
-  line-height: 1.5;
-  margin-left: 30px;
-  text-align: left;
-  font-size: 16px;
-  margin-bottom:20px;
-}
-
-.Synonyms ul {
-  padding-left: 0;
-  margin-top: 8px;
-}
 

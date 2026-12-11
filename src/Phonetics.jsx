@@ -1,10 +1,11 @@
-import "./Results.css";
+import "./Phonetics.css";
 
 export default function Phonetics(props) {
     return (
         <div className="Phonetics">
-          <a href={props.phonetics.audio} target="_blank"></a><br />
-         {props.phonetics.text}
+          <a href={props.phonetics.audio} target="_blank">Listen</a>
+          <br />
+         <div className="Phonetics_text">{props.phonetics.text}</div>
         </div>
     );
 }
