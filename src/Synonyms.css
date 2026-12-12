@@ -1,9 +1,12 @@
 .Synonyms {
-    margin: 20px 0 0;
+    margin: 25px 0 25px 0 ;
     padding: 0;
 }
 
-.Synonyms li {
-    display:inline-block;
-    padding-right: 10px;
+.Synonyms ul {
+    display:flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    gap:15px;
+    list-style:none;
 }

@@ -5,7 +5,7 @@ body {
 
 .container {
   background:#F0F8FF;
-  max-width: 700px;
+  max-width: 960px;
   border:1px solid grey;
   border-radius:7px;
   padding:20px;
